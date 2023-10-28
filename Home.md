@@ -7,5 +7,6 @@ This Data Model cover the following business scenario.
 - Manage Vulnerability of the server
 - Customize Notification template
 
-![image](https://github.com/setiamanlhc/ATM-Hackathon/assets/1590866/ba2197f8-414f-4cf1-a68d-d11511a95aae)
+![image](https://github.com/setiamanlhc/ATM-Hackathon/assets/1590866/0a525ab3-3978-4f7a-b3d3-ca7a027984c2)
+
 
